@@ -481,10 +481,7 @@ main {
   font-size: 14px;
 }
 
-.language-link:hover {
-  color: var(--orange-yellow-crayola);
-  background: var(--border-gradient-onyx);
-}
+.language-link:hover,
 
 .language-link.active {
   color: var(--orange-yellow-crayola);
