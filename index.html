@@ -5,21 +5,12 @@
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Shiyi Ni - Personal Portfolio</title>
+  <title>Shiyi Ni | Computer Vision & Software Development</title>
+  <meta name="description" content="Shiyi Ni: Monash Computer Science, TCL RayNeo internship, AR hand tracking and gesture recognition, full-stack development, and learning notes.">
 
-  <!--
-    - favicon
-  -->
   <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
-
-  <!--
-    - custom css link
-  -->
   <link rel="stylesheet" href="./assets/css/style.css">
 
-  <!--
-    - google font link
-  -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -27,15 +18,7 @@
 
 <body>
 
-  <!--
-    - #MAIN
-  -->
-
   <main>
-
-    <!--
-      - #SIDEBAR
-    -->
 
     <aside class="sidebar" data-sidebar>
 
@@ -47,13 +30,11 @@
 
         <div class="info-content">
           <h1 class="name" title="Shiyi Ni">Shiyi Ni</h1>
-
-          <p class="title">A cs student at Monash University</p>
+          <p class="title">Computer vision · Software</p>
         </div>
 
         <button class="info_more-btn" data-sidebar-btn>
-          <span>Show Contacts</span>
-
+          <span>Links</span>
           <ion-icon name="chevron-down"></ion-icon>
         </button>
 
@@ -66,59 +47,25 @@
         <ul class="contacts-list">
 
           <li class="contact-item">
-
             <div class="icon-box">
               <ion-icon name="mail-outline"></ion-icon>
             </div>
 
             <div class="contact-info">
               <p class="contact-title">Email</p>
-
               <a href="mailto:nishiyi521@gmail.com" class="contact-link">nishiyi521@gmail.com</a>
             </div>
-
           </li>
 
           <li class="contact-item">
-
             <div class="icon-box">
-              <ion-icon name="phone-portrait-outline"></ion-icon>
+              <ion-icon name="sparkles-outline"></ion-icon>
             </div>
 
             <div class="contact-info">
-              <p class="contact-title">Phone</p>
-
-              <a href="tel:+8615867218045" class="contact-link">+86 15867218045</a>
+              <p class="contact-title">Education</p>
+              <span>Monash · Computer Science</span>
             </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="calendar-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Birthday</p>
-
-              <time datetime="2004-05-21">May 21, 2004</time>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="location-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Location</p>
-
-              <address>Ningbo, Zhejiang, China</address>
-            </div>
-
           </li>
 
         </ul>
@@ -126,15 +73,16 @@
         <div class="separator"></div>
 
         <ul class="social-list">
+<li class="social-item"><a href="https://www.linkedin.com/in/shiyi-ni-62136a354/" class="social-link" aria-label="LinkedIn"><ion-icon name="logo-linkedin"></ion-icon></a></li>
 
           <li class="social-item">
-            <a href="https://github.com/ShiyiNinini" class="social-link">
+            <a href="https://github.com/ShiyiNinini" class="social-link" aria-label="GitHub">
               <ion-icon name="logo-github"></ion-icon>
             </a>
           </li>
 
           <li class="social-item">
-            <a href="https://www.instagram.com/sh1y11._?igsh=OTU1aHY3eDh4aWcz&utm_source=qr" class="social-link">
+            <a href="https://www.instagram.com/sh1y11._?igsh=OTU1aHY3eDh4aWcz&utm_source=qr" class="social-link" aria-label="Instagram">
               <ion-icon name="logo-instagram"></ion-icon>
             </a>
           </li>
@@ -145,915 +93,340 @@
 
     </aside>
 
-
-    <!--
-        - #Language Switcher
-      -->
-      <div class = "language-switcher">
-
-        <span class = "language-link">EN</span>
-
-        <span class="lang-separator">|</span>
-
-        <a href="index-zh.html" class = "language-link">CN</a>
-
-      </div>
-
-
-    <!--
-      - #main-content
-    -->
+    <div class="language-switcher">
+      <span class="language-link">EN</span>
+      <span class="lang-separator">|</span>
+      <a href="index-zh.html" class="language-link">CN</a>
+    </div>
 
     <div class="main-content">
 
-      <!--
-        - #NAVBAR
-      -->
-
       <nav class="navbar">
-
         <ul class="navbar-list">
-
           <li class="navbar-item">
-            <button class="navbar-link  active" data-nav-link>About</button>
+            <button class="navbar-link active" data-nav-link data-page="about">About</button>
           </li>
-
+          <li class="navbar-item"><button class="navbar-link" data-nav-link data-page="resume">Resume</button></li>
           <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Resume</button>
+            <button class="navbar-link" data-nav-link data-page="insights">Insights</button>
           </li>
-
           <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Portfolio</button>
+            <button class="navbar-link" data-nav-link data-page="projects">Projects</button>
           </li>
-
           <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Blog</button>
+            <button class="navbar-link" data-nav-link data-page="daily">Daily</button>
           </li>
-
           <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Contact</button>
+            <button class="navbar-link" data-nav-link data-page="contact">Contact</button>
           </li>
-
         </ul>
-
       </nav>
 
-
-
-
-
-      <!--
-        - #ABOUT
-      -->
-
-      <article class="about  active" data-page="about">
+      <article class="about active" data-page="about">
 
         <header>
           <h2 class="h2 article-title">About me</h2>
         </header>
 
-        <section class="about-text">
-          <p>
-            I'm Shiyi Ni, a Computer Science student at Monash University.
-            I'm passionate about software development, data science, and artificial intelligence.
-            I enjoy turning innovative ideas into practical applications.
-          </p>
-
-          <p>
-            Through continuous learning and practice, I strive to create user-friendly and efficient solutions.
-            I believe in the power of technology to make a positive impact on the world.
-          </p>
-        </section>
-
-
-        <!--
-          - service
-        -->
+        <section class="about-text"><p>Hi, I’m Shiyi Ni, a Computer Science undergraduate at Monash University, expecting to graduate in December 2026. My interests span computer vision, AR interaction, and software development. I enjoy turning perception algorithms into interactions people can experience.</p><p>Previously, I interned in perception algorithms at TCL RayNeo, investigating gyroscope vibration interference in gesture recognition and video-based 3D reconstruction. My projects explore stereo hand tracking, Meta Quest 3 interaction, and full-stack applications. This site also keeps my learning notes, observations, and everyday moments.</p><div class="profile-actions"><a href="./assets/documents/CV.pdf" download>Download CV</a><a href="https://www.linkedin.com/in/shiyi-ni-62136a354/">LinkedIn</a></div></section>
 
         <section class="service">
-
-          <h3 class="h3 service-title">What i'm Doing</h3>
+          <h3 class="h3 service-title">What I work on</h3>
 
           <ul class="service-list">
-
             <li class="service-item">
-
               <div class="service-icon-box">
-                <img src="./assets/images/icon-design.svg
-                " alt="design icon" width="40">
+                <img src="./assets/images/icon-design.svg" alt="idea icon" width="40">
               </div>
-
               <div class="service-content-box">
-                <h4 class="h4 service-item-title">Data Engineering</h4>
-
-                <p class="service-item-text">
-                  Working with SQL, ETL steps and data cleaning for analytics-ready datasets.
-                </p>
+                <h4 class="h4 service-item-title">Computer vision & AR</h4>
+                <p class="service-item-text">YOLO-OBB, UmeTrack, stereo hand tracking, and gesture interaction with Unity and Quest.</p>
               </div>
-
             </li>
 
             <li class="service-item">
-
               <div class="service-icon-box">
-                <img src="./assets/images/icon-dev.svg" alt="Web development icon" width="40">
+                <img src="./assets/images/icon-dev.svg" alt="code icon" width="40">
               </div>
-
               <div class="service-content-box">
-                <h4 class="h4 service-item-title">Web development</h4>
-
-                <p class="service-item-text">
-                  Creating clean and responsive websites.
-                </p>
+                <h4 class="h4 service-item-title">Full-stack development</h4>
+                <p class="service-item-text">Java, Spring Boot, REST APIs, and JavaScript, with an emphasis on state management and testable interfaces.</p>
               </div>
-
             </li>
 
             <li class="service-item">
-
               <div class="service-icon-box">
-                <img src="./assets/images/icon-app.svg" alt="mobile app icon" width="40">
+                <img src="./assets/images/icon-app.svg" alt="learning icon" width="40">
               </div>
-
               <div class="service-content-box">
-                <h4 class="h4 service-item-title">Machine Learning</h4>
-
-                <p class="service-item-text">
-                  Experimenting with classification models and evaluation metrics.
-                </p>
+                <h4 class="h4 service-item-title">Data & visualisation</h4>
+                <p class="service-item-text">Exploring questions through data analysis and interactive charts, while keeping the reasoning visible.</p>
               </div>
-
             </li>
 
             <li class="service-item">
-
               <div class="service-icon-box">
                 <img src="./assets/images/icon-photo.svg" alt="camera icon" width="40">
               </div>
-
               <div class="service-content-box">
-                <h4 class="h4 service-item-title">Photography</h4>
-
-                <p class="service-item-text">
-                  Taking clean, aesthetic photos for daily life and social media.
-                </p>
+                <h4 class="h4 service-item-title">Communication & community</h4>
+                <p class="service-item-text">School Ambassador supporting student outreach, recruitment, orientation, and peer guidance.</p>
               </div>
-
             </li>
-
           </ul>
-
         </section>
-
-
-        <!--
-          - testimonials
-        -->
-
-        <section class="testimonials" style="display: none;">
-
-          <h3 class="h3 testimonials-title">Testimonials</h3>
-
-          <ul class="testimonials-list has-scrollbar">
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-1.png" alt="Daniel lewis" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Daniel lewis</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                    lot of experience
-                    and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                    consectetur adipiscing
-                    elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-2.png" alt="Jessica miller" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Jessica miller</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                    lot of experience
-                    and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                    consectetur adipiscing
-                    elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-3.png" alt="Emily evans" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Emily evans</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                    lot of experience
-                    and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                    consectetur adipiscing
-                    elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-4.png" alt="Henry william" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Henry william</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                    lot of experience
-                    and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                    consectetur adipiscing
-                    elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-          </ul>
-
-        </section>
-
-
-        <!--
-          - testimonials modal
-        -->
-
-        <div class="modal-container" data-modal-container>
-
-          <div class="overlay" data-overlay></div>
-
-          <section class="testimonials-modal">
-
-            <button class="modal-close-btn" data-modal-close-btn>
-              <ion-icon name="close-outline"></ion-icon>
-            </button>
-
-            <div class="modal-img-wrapper">
-              <figure class="modal-avatar-box">
-                <img src="./assets/images/avatar-1.png" alt="Daniel lewis" width="80" data-modal-img>
-              </figure>
-
-              <img src="./assets/images/icon-quote.svg" alt="quote icon">
-            </div>
-
-            <div class="modal-content">
-
-              <h4 class="h3 modal-title" data-modal-title>Daniel lewis</h4>
-
-              <time datetime="2021-06-14">14 June, 2021</time>
-
-              <div data-modal-text>
-                <p>
-                  Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                  lot of experience
-                  and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                  consectetur adipiscing
-                  elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                </p>
-              </div>
-
-            </div>
-
-          </section>
-
-        </div>
-
-
-        <!--
-          - skills
-        -->
 
         <section class="skills">
+          <h3 class="h3 skills-title">Tools I reach for</h3>
 
-          <h3 class="h3 skills-title">Technologies</h3>
-
-          <ul class="skills-list has-scrollbar">
-
-            <li class="skills-item">
-              <a href="#">
-                <img src="./assets/images/python_200.png" alt="skill logo">
-              </a>
-            </li>
-
-            <li class="skills-item">
-              <a href="#">
-                <img src="./assets/images/java_200.png" alt="skill logo">
-              </a>
-            </li>
-
-            <li class="skills-item">
-              <a href="#">
-                <img src="./assets/images/js.png" alt="skill logo">
-              </a>
-            </li>
-
-            <li class="skills-item">
-              <a href="#">
-                <img src="./assets/images/css_200.png" alt="skill logo">
-              </a>
-            </li>
-
-            <li class="skills-item">
-              <a href="#">
-                <img src="./assets/images/r_200.png" alt="skill logo">
-              </a>
-            </li>
-
-            <li class="skills-item">
-              <a href="#">
-                <img src="./assets/images/html_200.png" alt="skill logo">
-              </a>
-            </li>
-
-            <li class="skills-item">
-              <a href="#">
-                <img src="./assets/images/sql_200.png" alt="skill logo">
-              </a>
-            </li>
-
-          </ul>
-
+          <ul class="skill-tags"><li>Python</li><li>PyTorch</li><li>OpenCV</li><li>C</li><li>Java</li><li>JavaScript</li><li>HTML/CSS</li><li>MATLAB</li><li>Git</li><li>Unity</li><li>C#</li><li>Spring Boot</li></ul>
         </section>
 
       </article>
 
-
-
-
-
-      <!--
-        - #RESUME
-      -->
-
-      <article class="resume" data-page="resume">
+      <article class="resume" data-page="resume"><header><h2 class="h2 article-title">Resume</h2></header><section class="timeline"><div class="title-wrapper"><div class="icon-box"><ion-icon name="briefcase-outline"></ion-icon></div><h3 class="h3">Education</h3></div><ol class="timeline-list"><li class="timeline-item"><h4 class="h4 timeline-item-title">Monash University · BSc in Computer Science</h4><span>February 2024 – December 2026 (expected)</span><p class="timeline-text">WAM: 75/100 (Distinction average).</p><p class="timeline-text">Core courses: Deep Learning, Theory of Computation, Algorithms and Data Structure, Databases, Discrete Mathematics, and Modeling for Data Analysis.</p></li></ol></section><section class="timeline"><div class="title-wrapper"><div class="icon-box"><ion-icon name="briefcase-outline"></ion-icon></div><h3 class="h3">Experience</h3></div><ol class="timeline-list"><li class="timeline-item"><h4 class="h4 timeline-item-title">TCL RayNeo · Perception Algorithm Intern</h4><span>November 2025 – February 2026</span><p class="timeline-text">Investigated gyroscope vibration interference in Apple Watch-based AR gesture recognition through time- and frequency-domain analysis across ringtone and motion conditions.</p><p class="timeline-text">Evaluated comb, notch, and low-pass filters with ringtone-specific tuning, improving gesture recognition accuracy by approximately 10 percentage points during tested ringtone playback.</p><p class="timeline-text">Investigated diffusion-based temporal modeling for 2D-to-3D video reconstruction, comparing reconstruction accuracy, temporal consistency, and computational cost.</p></li></ol></section><section class="timeline"><div class="title-wrapper"><div class="icon-box"><ion-icon name="briefcase-outline"></ion-icon></div><h3 class="h3">Leadership & activities</h3></div><ol class="timeline-list"><li class="timeline-item"><h4 class="h4 timeline-item-title">School Ambassador</h4><span>Student outreach & campus activities</span><p class="timeline-text">Represented the university at recruitment and outreach events, communicating with prospective students and families. Supported orientation, campus activities, and peer guidance for incoming students.</p></li></ol></section><section class="about-text"><h3 class="h3">Languages</h3><p>Chinese (native) · English (fluent)</p><div class="profile-actions"><a href="./assets/documents/CV.pdf" download>Download CV</a><a href="https://www.linkedin.com/in/shiyi-ni-62136a354/">LinkedIn</a></div></section></article>
+<article class="resume" data-page="insights">
 
         <header>
-          <h2 class="h2 article-title">Resume</h2>
+          <h2 class="h2 article-title">Insights</h2>
         </header>
 
         <section class="timeline">
-
           <div class="title-wrapper">
             <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
+              <ion-icon name="bulb-outline"></ion-icon>
             </div>
-
-            <h3 class="h3">Education</h3>
+            <h3 class="h3">Thought cards</h3>
           </div>
 
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Monash University</h4>
-
-              <span>2024 - Present</span>
-
+          <ol class="timeline-list insight-list">
+            <li class="timeline-item insight-card">
+              <h4 class="h4 timeline-item-title">Technology should feel touchable</h4>
+              <span>Tech observation</span>
               <p class="timeline-text">
-                Bachelor of Computer Science. Specialise in Computer Science in Data Science.
+                I like tools that turn abstract systems into clear feedback. A dashboard, a tiny animation,
+                or a well-named button can make complicated ideas less cold.
               </p>
-
-              <p class="timeline-text">
-                Key courses: Python, Java, Data Modelling, Theory of Computation, Algorithm and Data
-                Structure, Databases, Object oriented design and implementation, Data Visualisation
-              </p>
-
             </li>
 
+            <li class="timeline-item insight-card">
+              <h4 class="h4 timeline-item-title">Data is not neutral until someone asks why</h4>
+              <span>Data note</span>
+              <p class="timeline-text">
+                Charts can look precise and still miss the human question. I want my data work to keep the
+                context visible, not just the numbers.
+              </p>
+            </li>
+
+            <li class="timeline-item insight-card">
+              <h4 class="h4 timeline-item-title">Learning gets easier when it becomes visible</h4>
+              <span>Study method</span>
+              <p class="timeline-text">
+                I collect notes, sketches, examples, and small projects because they let me see what I know,
+                what I only think I know, and what still needs a second look.
+              </p>
+            </li>
+
+            <li class="timeline-item insight-card">
+              <h4 class="h4 timeline-item-title">A personal website can be a living desk</h4>
+              <span>Personal web</span>
+              <p class="timeline-text">
+                Not everything has to be finished before it deserves a place. This site is allowed to be
+                part portfolio, part notebook, part open window.
+              </p>
+            </li>
           </ol>
-
-        </section>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3">Intern Experience</h3>
-          </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">China Construction Bank</h4>
-
-              <span>2024.12 - 2025.1</span>
-
-              <p class="timeline-text">
-                * Utilized Excel and SQL to analyze over 10,000 business records, collecting and examining
-                customer behavior, market demand, and sales data across multiple dimensions.
-              </p>
-
-              <p class="timeline-text">
-                * Maintained a database containing thousands of customer profiles, ensuring data accuracy and
-                improving customer satisfaction.
-              </p>
-
-              <p class="timeline-text">
-                * Contributed to building customer behavior analysis models, applying analytical algorithms to
-                segment users for precision marketing strategies.
-              </p>
-
-            </li>
-
-          </ol>
-
-        </section>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3">Project</h3>
-          </div>
-         
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Survival Simulation Game</h4>
-
-              <span>2025.5 - 2025.9</span>
-
-              <p class="timeline-text">
-                Tech Stack: Java (backend), React (frontend), WebSocket (real-time communication).
-              </p>
-
-              <p class="timeline-text">
-               Designed and developed a full-stack web-based multiplayer online game integrating
-               RPG and real-time interaction elements.
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">E-commerce Customer Retention Prediction & Segmentation</h4>
-
-              <span>2025.9 - 2025.10</span>
-
-              <p class="timeline-text">
-                Cleaned and modeled 500K+ e-commerce transactions using Python, developing RFM features, 
-                customer segmentation (K-Means), and a repurchase prediction model (AUC = 0.81).
-              </p>
-
-              <p class="timeline-text">
-               Built Tableau dashboards and delivered targeted retention and marketing 
-               recommendations based on key drivers such as Recency and Monetary.
-              </p>
-
-            </li>
-
-          </ol>
-
-        </section>
-
-        <section class="skill">
-
-          <h3 class="h3 skills-title">My skills</h3>
-
-          <ul class="skills-list content-card">
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Web develop</h5>
-                <data value="60">60%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 60%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Database</h5>
-                <data value="70">80%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 80%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Data analysis</h5>
-                <data value="90">80%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 80%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Machine Learning</h5>
-                <data value="50">50%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 50%;"></div>
-              </div>
-
-            </li>
-
-          </ul>
-
         </section>
 
       </article>
 
-
-
-
-
-      <!--
-        - #PORTFOLIO
-      -->
-
-      <article class="portfolio" data-page="portfolio">
+      <article class="portfolio" data-page="projects">
 
         <header>
-          <h2 class="h2 article-title">Portfolio</h2>
+          <h2 class="h2 article-title">Projects</h2>
         </header>
 
         <section class="projects">
 
           <ul class="filter-list">
-
-            <li class="filter-item">
-              <button class="active" data-filter-btn>All</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Web Development</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Data Visualisation</button>
-            </li>
-
+            <li class="filter-item"><button class="active" data-filter-btn data-category="all">All</button></li>
+            <li class="filter-item"><button data-filter-btn data-category="tech experiments">Tech experiments</button></li>
+            <li class="filter-item"><button data-filter-btn data-category="data observations">Data observations</button></li>
+            <li class="filter-item"><button data-filter-btn data-category="small builds">Small builds</button></li>
           </ul>
 
           <div class="filter-select-box">
-
             <button class="filter-select" data-select>
-
               <div class="select-value" data-selecct-value>Select category</div>
-
-              <div class="select-icon">
-                <ion-icon name="chevron-down"></ion-icon>
-              </div>
-
+              <div class="select-icon"><ion-icon name="chevron-down"></ion-icon></div>
             </button>
 
             <ul class="select-list">
-
-              <li class="select-item">
-                <button data-select-item>All</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Web Development</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Data Visualisation</button>
-              </li>
-
+              <li class="select-item"><button data-select-item data-category="all">All</button></li>
+              <li class="select-item"><button data-select-item data-category="tech experiments">Tech experiments</button></li>
+              <li class="select-item"><button data-select-item data-category="data observations">Data observations</button></li>
+              <li class="select-item"><button data-select-item data-category="small builds">Small builds</button></li>
             </ul>
-
           </div>
 
           <ul class="project-list">
-
-            <li class="project-item  active" data-filter-item data-category="data visualisation">
+<li id="ar-hand-tracking" class="project-item active cv-project" data-filter-item data-category="tech experiments"><div class="cv-project-visual"><p>AR / COMPUTER VISION</p><h3 class="h3">Hand Tracking & Gesture Recognition for AR</h3><span>March 2026 – present</span></div><p class="project-description">Stereo tracking combines YOLO-OBB and UmeTrack with calibrated association, pose-guided crops, and per-hand recovery. A Quest XR Hands adapter maps joints to 21 landmarks for rule-based gestures, with a bidirectional Unity–Python TCP bridge.</p><p class="project-stack">Python · PyTorch · OpenCV · T265 · Unity · C# · Quest 3</p></li>
+<li id="farmers-day" class="project-item active cv-project" data-filter-item data-category="small builds"><div class="cv-project-visual"><p>JAVA / FULL STACK</p><h3 class="h3">A Farmer’s Day · Full-Stack Adventure</h3><span>March – June 2025</span></div><p class="project-description">Designed 6 REST endpoints and DTOs for an interactive JavaScript frontend. Built command-replay persistence with Spring Data JPA and H2, and authored 7 API integration tests covering sessions, turns, invalid input, map state, save/load, and health checks.</p><p class="project-stack">Java · Spring Boot · JPA · H2 · REST · JavaScript · Maven</p></li>
+<li class="project-item active" data-filter-item data-category="small builds">
+              <a href="./wam-calculator.html">
+                <figure class="project-img project-img-tool">
+                  <div class="project-item-icon-box"><ion-icon name="calculator-outline"></ion-icon></div>
+                  <div class="project-tool-preview" aria-hidden="true">
+                    <span>WAM</span>
+                    <strong>73.33</strong>
+                    <small>Level weighted</small>
+                  </div>
+                </figure>
+                <h3 class="project-title">WAM Calculator</h3>
+                <p class="project-category">Small builds</p>
+              </a>
+            </li>
+<li class="project-item active" data-filter-item data-category="data observations">
               <a href="https://public.tableau.com/app/profile/shiyi.ni/viz/assigment1_17567857106050/Dashboard1#1">
-
                 <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-1.png" alt="tableau" loading="lazy">
+                  <div class="project-item-icon-box"><ion-icon name="eye-outline"></ion-icon></div>
+                  <img src="./assets/images/project-1.png" alt="Malaysia economy dashboard" loading="lazy">
                 </figure>
-
-                <h3 class="project-title">Explore Malaysia's Economy and employment</h3>
-
-                <p class="project-category">Data Visualisation</p>
-
+                <h3 class="project-title">Malaysia economy and employment</h3>
+                <p class="project-category">Data observations</p>
               </a>
             </li>
-
-            <li class="project-item  active" data-filter-item data-category="data visualisation">
+<li class="project-item active" data-filter-item data-category="data observations">
               <a href="https://shiyininini.github.io/FIT3179_Visualisation2/">
-
                 <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-2.png" alt="orizon" loading="lazy">
+                  <div class="project-item-icon-box"><ion-icon name="eye-outline"></ion-icon></div>
+                  <img src="./assets/images/project-2.png" alt="Population and hospital beds visualisation" loading="lazy">
                 </figure>
-
-                <h3 class="project-title">Where People Live Vs Where Beds Are</h3>
-
-                <p class="project-category">Data Visualisation</p>
-
+                <h3 class="project-title">Where people live vs. where beds are</h3>
+                <p class="project-category">Data observations</p>
               </a>
             </li>
-
-            <li class="project-item  active" data-filter-item data-category="web design">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-5.png" alt="dsm." loading="lazy">
-                </figure>
-
-                <h3 class="project-title">DSM.</h3>
-
-                <p class="project-category">Web design</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web design">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-6.png" alt="metaspark" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">MetaSpark</h3>
-
-                <p class="project-category">Web design</p>
-
-              </a>
-            </li>
-
           </ul>
 
         </section>
 
       </article>
 
-
-
-
-
-      <!--
-        - #BLOG
-      -->
-
-      <article class="blog" data-page="blog">
+      <article class="blog" data-page="daily">
 
         <header>
-          <h2 class="h2 article-title">Blog</h2>
+          <h2 class="h2 article-title">Daily</h2>
         </header>
 
         <section class="blog-posts">
-
           <ul class="blog-posts-list">
 
             <li class="blog-post-item">
               <a href="https://www.notion.so/FIT2004-Data-Structure-and-Algorithm-2afb1edc35d180cd822cc4b319228194?source=copy_link">
-
                 <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-1.jpg" alt="Algorithm and Data Structure" loading="lazy">
+                  <img src="./assets/images/blog-1.jpg" alt="Algorithm notes" loading="lazy">
                 </figure>
-
                 <div class="blog-content">
-
                   <div class="blog-meta">
-                    <p class="blog-category">Study Notes</p>
-
+                    <p class="blog-category">Learning</p>
                     <span class="dot"></span>
-
                     <time datetime="2025-06-23">Semester 1, 2025</time>
                   </div>
-
-                  <h3 class="h3 blog-item-title">Algorithm and Data Structure</h3>
-
-                  <p class="blog-text">
-                    Monash University FIT2004 Course Notes, for reference only.
-                  </p>
-
+                  <h3 class="h3 blog-item-title">Algorithm notes I want to keep</h3>
+                  <p class="blog-text">A practical shelf for FIT2004 notes, reminders, and examples I may need again.</p>
                 </div>
-
               </a>
             </li>
 
             <li class="blog-post-item">
               <a href="https://www.notion.so/FIT2014-Theory-of-Computation-2afb1edc35d180adaa15e69ba8d8baa2?source=copy_link">
-
                 <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-2.jpeg" alt="Theory of computation" loading="lazy">
+                  <img src="./assets/images/blog-2.jpeg" alt="Theory of computation notes" loading="lazy">
                 </figure>
-
                 <div class="blog-content">
-
                   <div class="blog-meta">
-                    <p class="blog-category">Study Notes</p>
-
+                    <p class="blog-category">Thinking</p>
                     <span class="dot"></span>
-
                     <time datetime="2025-11-18">Semester 2, 2025</time>
                   </div>
-
-                  <h3 class="h3 blog-item-title">Theory of computation</h3>
-
-                  <p class="blog-text">
-                    Monash University FIT2014 Course Notes, representing personal records taken during the learning process.
-                  </p>
-
+                  <h3 class="h3 blog-item-title">When computation becomes a puzzle</h3>
+                  <p class="blog-text">Personal notes from theory of computation, written while trying to make the abstract friendly.</p>
                 </div>
-
               </a>
             </li>
 
             <li class="blog-post-item">
               <a href="https://www.notion.so/FIT2086-Data-Modelling-2afb1edc35d1809583b1d33c35454f43?source=copy_link">
-
                 <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-3.jpg" alt="Data Modelling" loading="lazy">
+                  <img src="./assets/images/blog-3.jpg" alt="Data modelling notes" loading="lazy">
                 </figure>
-
                 <div class="blog-content">
-
                   <div class="blog-meta">
-                    <p class="blog-category">Study Notes</p>
-
+                    <p class="blog-category">Data</p>
                     <span class="dot"></span>
-
                     <time datetime="2025-06-23">Semester 2, 2025</time>
                   </div>
-
-                  <h3 class="h3 blog-item-title">Data Modelling</h3>
-
-                  <p class="blog-text">
-                    Monash University FIT2086 Course Notes.
-                  </p>
-
+                  <h3 class="h3 blog-item-title">Data modelling as a way to tidy thought</h3>
+                  <p class="blog-text">Course notes and little reminders about entities, relationships, and better questions.</p>
                 </div>
-
               </a>
             </li>
 
             <li class="blog-post-item">
               <a href="#">
-
                 <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-4.jpg" alt="Chinese Cuisine" loading="lazy">
+                  <img src="./assets/images/blog-4.jpg" alt="Food notes" loading="lazy">
                 </figure>
-
                 <div class="blog-content">
-
                   <div class="blog-meta">
                     <p class="blog-category">Food</p>
-
                     <span class="dot"></span>
-
                     <time datetime="2025-11-18">Nov 18, 2025</time>
                   </div>
-
-                  <h3 class="h3 blog-item-title">Must Try Chinese Cuisine</h3>
-
-                  <p class="blog-text">
-                    My personal favorite restaurants.
-                  </p>
-
+                  <h3 class="h3 blog-item-title">Restaurants I would revisit</h3>
+                  <p class="blog-text">A tiny list for meals that made ordinary days feel a little brighter.</p>
                 </div>
-
               </a>
             </li>
 
             <li class="blog-post-item">
               <a href="#">
-
                 <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-5.jpg" alt="Moblie App Development" loading="lazy">
+                  <img src="./assets/images/blog-5.jpg" alt="Mobile app development" loading="lazy">
                 </figure>
-
                 <div class="blog-content">
-
                   <div class="blog-meta">
-                    <p class="blog-category">Study Notes</p>
-
+                    <p class="blog-category">Building</p>
                     <span class="dot"></span>
-
                     <time datetime="2026-02-23">Semester 1, 2026</time>
                   </div>
-
-                  <h3 class="h3 blog-item-title">Mobile App Development</h3>
-
-                  <p class="blog-text">
-                    Coming soon.
-                  </p>
-
+                  <h3 class="h3 blog-item-title">Mobile app development diary</h3>
+                  <p class="blog-text">Coming soon: notes from turning screens, flows, and user moments into an app.</p>
                 </div>
-
               </a>
             </li>
 
             <li class="blog-post-item">
               <a href="#">
-
                 <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-6.jpg" alt="My Life" loading="lazy">
+                  <img src="./assets/images/blog-6.jpg" alt="Campus life" loading="lazy">
                 </figure>
-
                 <div class="blog-content">
-
                   <div class="blog-meta">
-                    <p class="blog-category">Daliy</p>
-
+                    <p class="blog-category">Campus</p>
                     <span class="dot"></span>
-
                     <time datetime="2025-10-07">Oct 7, 2025</time>
                   </div>
-
-                  <h3 class="h3 blog-item-title">My School Life</h3>
-
-                  <p class="blog-text">
-                    Recording my daily life as a student at Monash University.
-                  </p>
-
+                  <h3 class="h3 blog-item-title">Small scenes from school life</h3>
+                  <p class="blog-text">Class days, late notes, coffee breaks, and small moments I want to remember.</p>
                 </div>
-
               </a>
             </li>
 
           </ul>
-
         </section>
 
       </article>
-
-
-
-
-
-      <!--
-        - #CONTACT
-      -->
 
       <article class="contact" data-page="contact">
 
@@ -1061,35 +434,33 @@
           <h2 class="h2 article-title">Contact</h2>
         </header>
 
-        <section class="mapbox" data-mapbox>
-          <figure>
-            <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.8968937847473!2d144.96305757652862!3d-37.81036344202164!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad642b4758afc1d%3A0x3119cc820fdfc62e!2sMelbourne%20VIC%2C%20Australia!5e0!3m2!1sen!2sau!4v1234567890123!5m2!1sen!2sau"
-              width="400" height="300" loading="lazy"></iframe>
-          </figure>
-        </section>
+        <section class="about-text contact-intro"><p>Get in touch about computer vision, AR interaction, software development, or project collaboration.</p></section>
 
-        <section class="contact-form">
-
-          <h3 class="h3 form-title">Contact Form</h3>
-
-          <form action="#" class="form" data-form>
-
-            <div class="input-wrapper">
-              <input type="text" name="fullname" class="form-input" placeholder="Full name" required data-form-input>
-
-              <input type="email" name="email" class="form-input" placeholder="Email address" required data-form-input>
+        <section class="contact-links">
+<a class="contact-link-card" href="https://www.linkedin.com/in/shiyi-ni-62136a354/"><div class="icon-box"><ion-icon name="logo-linkedin"></ion-icon></div><div><h3 class="h4">LinkedIn</h3><p>Professional profile and connections.</p></div></a>
+          <a class="contact-link-card" href="mailto:nishiyi521@gmail.com">
+            <div class="icon-box"><ion-icon name="mail-outline"></ion-icon></div>
+            <div>
+              <h3 class="h4">Email</h3>
+              <p>nishiyi521@gmail.com</p>
             </div>
+          </a>
 
-            <textarea name="message" class="form-input" placeholder="Your Message" required data-form-input></textarea>
+          <a class="contact-link-card" href="https://github.com/ShiyiNinini">
+            <div class="icon-box"><ion-icon name="logo-github"></ion-icon></div>
+            <div>
+              <h3 class="h4">GitHub</h3>
+              <p>Projects, experiments, and code notes.</p>
+            </div>
+          </a>
 
-            <button class="form-btn" type="submit" disabled data-form-btn>
-              <ion-icon name="paper-plane"></ion-icon>
-              <span>Send Message</span>
-            </button>
-
-          </form>
-
+          <a class="contact-link-card" href="https://www.instagram.com/sh1y11._?igsh=OTU1aHY3eDh4aWcz&utm_source=qr">
+            <div class="icon-box"><ion-icon name="logo-instagram"></ion-icon></div>
+            <div>
+              <h3 class="h4">Instagram</h3>
+              <p>Photos, fragments, and daily scenes.</p>
+            </div>
+          </a>
         </section>
 
       </article>
@@ -1098,19 +469,7 @@
 
   </main>
 
-
-
-
-
-
-  <!--
-    - custom js link
-  -->
   <script src="./assets/js/script.js"></script>
-
-  <!--
-    - ionicon link
-  -->
   <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
   <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
 

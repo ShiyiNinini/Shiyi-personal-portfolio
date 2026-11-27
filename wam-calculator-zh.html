@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WAM 计算器 - 倪诗怡</title>
+  <meta name="description" content="根据课程 level 权重计算 WAM 的小工具。">
+
+  <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <main class="tool-main">
+    <article class="tool-page active">
+      <header class="tool-header">
+        <a class="tool-back-link" href="./index-zh.html#projects">
+          <ion-icon name="arrow-back-outline"></ion-icon>
+          <span>返回项目</span>
+        </a>
+
+        <h1 class="h2 article-title">WAM 计算器</h1>
+
+        <p class="tool-intro">
+          按学校规则计算 WAM：level 1 课程按一半权重，level 2 和 level 3 课程按完整权重。
+          每门课默认原始 credit 为 6。
+        </p>
+      </header>
+
+      <section
+        class="wam-calculator"
+        data-wam-calculator
+        data-language="zh"
+        data-course-placeholder="FIT2102"
+        data-mark-placeholder="75"
+        data-remove-label="删除这一行">
+        <div class="wam-summary" aria-live="polite">
+          <div class="wam-summary-item">
+            <span>WAM</span>
+            <strong data-wam-value>--</strong>
+          </div>
+
+          <div class="wam-summary-item">
+            <span>加权 credits</span>
+            <strong data-wam-credits>--</strong>
+          </div>
+        </div>
+
+        <p class="wam-status" data-wam-status>添加课程后即可计算 WAM。</p>
+
+        <div class="wam-table-wrap">
+          <table class="wam-table">
+            <thead>
+              <tr>
+                <th scope="col">课程代码</th>
+                <th scope="col">分数</th>
+                <th scope="col">Level</th>
+                <th scope="col">权重</th>
+                <th scope="col">错误提示</th>
+                <th scope="col"><span class="sr-only">删除</span></th>
+              </tr>
+            </thead>
+
+            <tbody data-wam-rows></tbody>
+          </table>
+        </div>
+
+        <div class="wam-actions">
+          <button class="form-btn" type="button" data-wam-add-row>
+            <ion-icon name="add-outline"></ion-icon>
+            <span>添加课程</span>
+          </button>
+
+          <button class="form-btn wam-secondary-btn" type="button" data-wam-calculate>
+            <ion-icon name="calculator-outline"></ion-icon>
+            <span>计算</span>
+          </button>
+
+          <button class="form-btn wam-secondary-btn" type="button" data-wam-clear>
+            <ion-icon name="refresh-outline"></ion-icon>
+            <span>清空</span>
+          </button>
+        </div>
+
+        <template data-wam-row-template>
+          <tr data-wam-row>
+            <td>
+              <input class="form-input" type="text" inputmode="text" autocomplete="off" data-wam-course>
+            </td>
+            <td>
+              <input class="form-input" type="number" min="0" max="100" step="0.01" data-wam-mark>
+            </td>
+            <td data-wam-level>-</td>
+            <td data-wam-weight>-</td>
+            <td class="wam-error" data-wam-error></td>
+            <td>
+              <button class="wam-remove-btn" type="button" data-wam-remove>
+                <ion-icon name="trash-outline"></ion-icon>
+              </button>
+            </td>
+          </tr>
+        </template>
+      </section>
+    </article>
+  </main>
+
+  <script src="./assets/js/wam-calculator.js"></script>
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+</html>
